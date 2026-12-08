@@ -1,0 +1,11 @@
+.site-foot {
+  background: var(--color-dark-glare);
+  color: var(--color-light);
+  line-height: var(--leading-flat);
+  padding-block: var(--space-m);
+}
+
+/* Future proof if other elements are added inside the wrapper */
+.site-foot .wrapper * {
+  margin: 0;
+}
