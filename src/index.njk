@@ -5,6 +5,7 @@ title: 'Bloom'
 {% extends "layouts/base.njk" %}
 
 {% block content %}
+  {{ design.patterns.renderPattern('nav', {}) | safe }}
   {{ design.patterns.renderPattern('hero', {}) | safe }}
   {{ design.patterns.renderPattern('headline', {}) | safe }}
   {{ design.patterns.renderPattern('labelled-icon', { utilities: 'text-light text-step-2' }) | safe }}
