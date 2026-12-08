@@ -6,6 +6,7 @@ title: 'Bloom'
 
 {% block content %}
   {{ design.patterns.renderPattern('site-head', {}) | safe }}
+  {{ design.patterns.renderPattern('masthead', {}) | safe }}
   {{ design.patterns.renderPattern('hero', {}) | safe }}
   {{ design.patterns.renderPattern('headline', {}) | safe }}
   {{ design.patterns.renderPattern('labelled-icon', { utilities: 'text-light text-step-2' }) | safe }}
