@@ -60,3 +60,18 @@
   --rolodex-text: var(--color-light);
   --rolodex-bg: var(--color-dark-glare);
 }
+
+
+@media screen(lg) {
+  /* Apply a sticky position treatment only for viewports that are large and up */
+  .rolodex__list li {
+    position: sticky;
+    top: var(--gutter);
+  }
+  
+  /* Bail on sticky positioning if user is using keyboard navigation */
+  .rolodex__list:has(.rolodex__item:focus-visible) li {
+    position: relative;
+  }
+}
+
