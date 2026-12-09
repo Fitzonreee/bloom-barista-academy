@@ -35,10 +35,18 @@ h3 {
   max-width: 35ch;
 }
 
+:is(h1, h2, h3, h4):where(
+    [class*='text-step-10'],
+    [class*='text-step-11'],
+    [class*='text-step-12']
+  ) {
+  line-height: var(--leading-micro);
+  font-weight: var(--font-black);
+}
+
 :is(h4, h5, h6) {
   font-size: var(--size-step-3);
 }
-
 
 small {
   font-size: var(--size-step-0);
