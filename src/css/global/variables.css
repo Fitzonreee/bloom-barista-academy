@@ -11,5 +11,6 @@
   --radius-m: 0.75rem;
   --radius-l: 2.5rem;
   --uppercase-kerning: 0.04ch;
+  --indent-size: var(--space-xs-l);
 }
 
