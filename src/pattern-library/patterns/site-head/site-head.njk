@@ -1,22 +1,19 @@
 <header class="site-head wrapper">
-  <div class="sidebar">
+  <div class="repel site-head__inner">
     <div class="site-head__brand">
       <a href="/">
-        Bloom Barista Academy
+        {{ data.brandName }}
       </a>
     </div>
     <nav aria-label="primary" class="nav">
       <ul class="cluster" role="list">
-        <li>
-          <a href="/courses">Courses</a>
-        </li>
-        <li>
-          <a href="/about">About</a>
-        </li>
-        <li>
-          <a href="/contact">Contact</a>
-        </li>
+        {% for item in data.items %}
+          <li>
+            <a href="{{ item.href }}" {% if item.current %}aria-current="page"{% endif %}>{{ item.label }}</a>
+          </li>
+        {% endfor %}
       </ul>
     </nav>
   </div>
+  <hr/>
 </header>
