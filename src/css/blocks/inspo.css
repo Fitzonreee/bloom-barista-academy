@@ -7,6 +7,7 @@
   font-weight: var(--font-black);
   line-height: var(--leading-micro);
   text-wrap: balance;
+  text-align: right;
   z-index: 1;
 }
 
@@ -33,12 +34,12 @@
 
 .inspo__heading:first-of-type {
   grid-row: 1;
-  transform: translateY(0.3cap);
+  transform: translateY(0.4cap);
 }
 
 .inspo__heading:last-of-type {
   grid-row: 3;
-  transform: translateY(-0.5cap);
+  transform: translateY(-0.55cap);
 }
 
 .inspo__stripe {
